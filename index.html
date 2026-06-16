@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>SOC Dashboard</title>
+</head>
+<body>
+
+<h1>Failed Login Detection Dashboard</h1>
+
+<h2>Total Failed Logins</h2>
+<h1>{{ total_logins }}</h1> 
+
+<table border="1">
+    <tr>
+        <th>ID</th>
+        <th>Timestamp</th>
+        <th>Username</th>
+        <th>Status</th>
+    </tr>
+
+    {% for row in data %}
+    <tr>
+        <td>{{ row[0] }}</td>
+        <td>{{ row[1] }}</td>
+        <td>{{ row[2] }}</td>
+        <td>{{ row[3] }}</td>
+    </tr>
+    {% endfor %}
+
+</table>
+
+</body>
+</html>
